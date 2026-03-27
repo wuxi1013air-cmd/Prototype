@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <title>聊天产品原型（仿微信）</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="device" aria-label="手机外框">
+      <div class="device__notch" aria-hidden="true"></div>
+      <div class="app" id="app">
+        <header class="topbar" role="banner">
+          <div class="topbar__title" id="topbarTitle">聊天</div>
+          <div class="topbar__actions">
+            <button class="icon-btn" id="topbarAction" type="button" aria-label="操作">＋</button>
+          </div>
+        </header>
+
+        <main class="main" id="main" role="main" aria-live="polite"></main>
+
+        <nav class="tabbar" id="tabbar" role="navigation" aria-label="主导航">
+          <a class="tabbar__item" href="#/chats" data-tab="chats" aria-label="聊天">
+            <div class="tabbar__icon">💬</div>
+            <div class="tabbar__label">聊天</div>
+            <div class="tabbar__badge" id="badgeChats" hidden>0</div>
+          </a>
+          <a class="tabbar__item" href="#/contacts" data-tab="contacts" aria-label="通讯录">
+            <div class="tabbar__icon">👥</div>
+            <div class="tabbar__label">通讯录</div>
+          </a>
+          <a class="tabbar__item" href="#/discover" data-tab="discover" aria-label="发现">
+            <div class="tabbar__icon">🧭</div>
+            <div class="tabbar__label">发现</div>
+          </a>
+          <a class="tabbar__item" href="#/me" data-tab="me" aria-label="我">
+            <div class="tabbar__icon">🙂</div>
+            <div class="tabbar__label">我</div>
+          </a>
+        </nav>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="assertive" aria-atomic="true" hidden></div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
